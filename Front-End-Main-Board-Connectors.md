@@ -1,5 +1,10 @@
 # Goals
 
+* Co-planar arrangement of front-end and main boards -- no stacking, as it has several potential problems: ventilation, access to SO-DIMM socket, enclosure dimension variations and options (e.g. SoB).
+* Connector-integrated ground plane or nearly 2:1 pin:signal count to support good signal integrity for high-speed buses.
+* Compact width (ideally less than 4" / 100mm), to keep main board size down, and reduce the spread of signal buses across the board, which would require more effort for length matching.
+* Low cost.
+
 ## Front-End Scenarios
 
 ### 2 x USB 3.0
@@ -20,6 +25,6 @@ Front-end configuration signals:
 
 Support for supply and reference voltages:
 
-* 4 VUSB voltage
-* 4 Regulated front-end voltage
-* 2 I/O voltage references
+* 4 VUSB voltage (enough to carry 1A current).
+* 4 Regulated front-end voltage (enough to carry 1A current).
+* 2 I/O voltage references (variable, connected to FPGA banks).
