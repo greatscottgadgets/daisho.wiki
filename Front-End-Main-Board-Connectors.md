@@ -40,16 +40,24 @@ Given the above signal requirements and no signal multiplexing, we need a connec
 
 * QTH-RA: QTH-090-01-[F|L]-D-RA-WT-[PGP|K] -- not available? Samtec says "preliminary".
 * QSH-RA: QSH-090-01-[F|L]-D-RA-WT-[GP|K] -- not available? Samtec says "preliminary".
-* QTS-RA: QTS-100-01-[F|L]-D-RA-WT[|-SP] -- $13.13@1000. $13.69@1000 via Samtec.
-* QSS-RA: QSS-100-01-[F|L]-D-RA-WT -- $16.32@1000. $17.10@1000 via Samtec.
-* QRM8-RA: QRM8-078-01[|-L]-RA-GP-[K|TR] -- prohibitively expensive ($20+), 156 pins, requires multiplexing
-* QRF8-RA: QRF8-078-01[|-L]-RA-GP-[K|TR] -- prohibitively expensive ($20+), 156 pins, requires multiplexing
+* QTS-RA: QTS-100-01-[F|L]-D-RA-WT[|-SP] -- $13.13@1000.
+  * QTS-100-01-F-D-RA-WT is $13.69@1000 via Samtec.
+  * QTS-100-01-L-D-RA-WT is $15.96@1000 via Samtec.
+* QSS-RA: QSS-100-01-[F|L]-D-RA-WT -- $16.32@1000.
+  * QSS-100-01-F-D-RA-WT is $17.01@1000 via Samtec.
+  * QSS-100-01-L-D-RA-WT is $19.86@1000 via Samtec.
+* QRM8-RA: QRM8-078-01[|-L]-RA-GP-[K|TR] -- 156 pins, requires multiplexing
+  * QRM8-078-01-L-RA-GP is $18.18@1000 via Samtec.
+* QRF8-RA: QRF8-078-01[|-L]-RA-GP-[K|TR] -- 156 pins, requires multiplexing
+  * QRF8-078-01-L-RA-GP is $18.18@1000 via Samtec.
 * QMS-RA: QMS-[078|104]-01[|-SL]-D-RA[|-MG]-[K|TR] -- 156 pin model requires multiplexing
+  * QMS-078-01-SL-D-RA is $17.86@1000 via Samtec.
 * QMS-EM: QMS-[078|104]-01[|-SL]-D-EM2[|-PC4][|-TR] -- 156 pin model requires multiplexing
   * QMS-078-01-SL-D-EM2 is $14.29@1000 via Samtec.
   * QMS-104-01-SL-D-EM2 is $17.69@1000 via Samtec.
-* QFS-RA: QFS-[078|104]-01[|-SL]-D-RA-[K|TR] -- expensive, 156 pin model requires multiplexing
-* QFS-EM: QFS-[078|104]-01[|-SL]-D-EM2[|-TR] -- expensive, 156 pin model requires multiplexing
+* QFS-RA: QFS-[078|104]-01[|-SL]-D-RA-[K|TR] -- 156 pin model requires multiplexing
+  * QFS-078-01-SL-D-RA is $18.09@1000 via Samtec.
+* QFS-EM: QFS-[078|104]-01[|-SL]-D-EM2[|-TR] -- 156 pin model requires multiplexing
   * QFS-078-01-SL-D-EM2 is $14.70@1000 via Samtec.
   * QFS-104-01-SL-D-EM2 is $18.19@1000 via Samtec.
 * ERM8-RA: ERM8-075-01[|-L]-D-RA-[K|L][|-TR] -- no ground plane, 150 pins, requires multiplexing
