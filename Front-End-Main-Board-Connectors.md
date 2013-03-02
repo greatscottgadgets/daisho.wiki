@@ -38,20 +38,24 @@ Given the above signal requirements and no signal multiplexing, we need a connec
 
 ### Samtec
 
-* QTH-RA: QTH-090-01-[F|L]-D-RA-WT-[PGP|K]
-* QSH-RA: QSH-090-01-[F|L]-D-RA-WT-[GP|K]
-* QTS-RA: QTS-100-01-[F|L]-D-RA-WT[|-SP]
-* QSS-RA: QSS-100-01-[F|L]-D-RA-WT
-* QRM8-RA: QRM8-078-01[|-L]-RA-GP-[K|TR], 156 pins, requires multiplexing
-* QRF8-RA: QRF8-078-01[|-L]-RA-GP-[K|TR], 156 pins, requires multiplexing
-* QMS-RA: QMS-[078|104]-01[|-SL]-D-RA[|-MG]-[K|TR], 156 pin model requires multiplexing
-* QMS-EM: QMS-[078|104]-01[|-SL]-D-EM2[|-PC4][|-TR], 156 pin model requires multiplexing
-* QFS-RA: QFS-[078|104]-01[|-SL]-D-RA-[K|TR], 156 pin model requires multiplexing
-* QFS-EM: QFS-[078|104]-01[|-SL]-D-EM2[|-TR], 156 pin model requires multiplexing
-* ERM8-RA: ERM8-075-01[|-L]-D-RA-[K|L][|-TR], 150 pins, requires multiplexing
-* ERF8-RA: ERF8-075-01[|-L]-D-RA-[L|EGP][|-TR], 150 pins, requires multiplexing
-* ERM8-EM: ERM8-075-01[|-L]-D[|-EM2]-[L|EGPS][|-TR], 150 pins, requires multiplexing
-* ERF8-EM: ERF8-075-01[|-L]-D[|-EM2][|-EGPS][|-TR], 150 pins, requires multiplexing
-* SEAM/SEAF
-* SEAF-RA
-* HSEC8-RA/HSEC8-EM
+* QTH-RA: QTH-090-01-[F|L]-D-RA-WT-[PGP|K] -- not available? Samtec says "preliminary".
+* QSH-RA: QSH-090-01-[F|L]-D-RA-WT-[GP|K] -- not available? Samtec says "preliminary".
+* QTS-RA: QTS-100-01-[F|L]-D-RA-WT[|-SP] -- $13.13@1000. $13.69@1000 via Samtec.
+* QSS-RA: QSS-100-01-[F|L]-D-RA-WT -- $16.32@1000. $17.10@1000 via Samtec.
+* QRM8-RA: QRM8-078-01[|-L]-RA-GP-[K|TR] -- prohibitively expensive ($20+), 156 pins, requires multiplexing
+* QRF8-RA: QRF8-078-01[|-L]-RA-GP-[K|TR] -- prohibitively expensive ($20+), 156 pins, requires multiplexing
+* QMS-RA: QMS-[078|104]-01[|-SL]-D-RA[|-MG]-[K|TR] -- 156 pin model requires multiplexing
+* QMS-EM: QMS-[078|104]-01[|-SL]-D-EM2[|-PC4][|-TR] -- 156 pin model requires multiplexing
+  * QMS-078-01-SL-D-EM2 is $14.29@1000 via Samtec.
+  * QMS-104-01-SL-D-EM2 is $17.69@1000 via Samtec.
+* QFS-RA: QFS-[078|104]-01[|-SL]-D-RA-[K|TR] -- expensive, 156 pin model requires multiplexing
+* QFS-EM: QFS-[078|104]-01[|-SL]-D-EM2[|-TR] -- expensive, 156 pin model requires multiplexing
+  * QFS-078-01-SL-D-EM2 is $14.70@1000 via Samtec.
+  * QFS-104-01-SL-D-EM2 is $18.19@1000 via Samtec.
+* ERM8-RA: ERM8-075-01[|-L]-D-RA-[K|L][|-TR] -- no ground plane, 150 pins, requires multiplexing
+* ERF8-RA: ERF8-075-01[|-L]-D-RA-[L|EGP][|-TR] -- no ground plane, 150 pins, requires multiplexing
+* ERM8-EM: ERM8-075-01[|-L]-D[|-EM2]-[L|EGPS][|-TR] -- no ground plane, 150 pins, requires multiplexing
+* ERF8-EM: ERF8-075-01[|-L]-D[|-EM2][|-EGPS][|-TR] -- no ground plane, 150 pins, requires multiplexing
+
+* BTH-090-01-[F|L]-D-RA-WT[|-K], no ground plane(?), may not have enough pins
+* BSH-090-01-[F|L]-D-RA-WT[|-GP], no ground plane(?), may not have enough pins
