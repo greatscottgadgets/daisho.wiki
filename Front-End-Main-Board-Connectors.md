@@ -1,18 +1,14 @@
 # Goals
 
-## Worst-Case Parallel Interface Scenario
+## Front-End Scenarios
 
-Support 2 x USB 3.0 interfaces. This involves carrying:
+### 2 x USB 3.0
 
 * 78 (2 x 39) 250 MHz signal-ended signals
 * 24 (2 x 12) 60 MHz single-ended signals
 * 44 (2 x 22) configuration signals -- maybe less depending on what signals can be hard-wired, maybe less if we can multiplex some number of these signals serially.
 
 Total interface signals: 146.
-
-## Worst-Case High-Speed Serial Interface Scenario
-
-HDMI? Thunderbolt?
 
 ## Signals Common to All Scenarios
 
