@@ -36,7 +36,20 @@ Total common signals: 28.
 
 Given the above signal requirements and no signal multiplexing, we need a connector that has at least 174 signals, and at least 102 grounds, or a ground plane that is integral to the connector's design.
 
-### Samtec
+## Samtec
+
+# Stacking
+
+* QTH-090-01-F-D-A: $8.06, QSH-090-01-F-D-A: $7.90.
+* QTS-075-01-F-D-A: $6.72, QSS-075-01-F-D-A: $6.58.
+* QRM8-078-05.0-L-D-A: $10.41, QRF8-078-05.0-L-D-A: $10.41.
+* QMS-078-05.75-L-D-A: $11.47, QFS-078-04.25-L-D-A: $10.90.
+* QMSS-078-06.75-L-D-A: $15.57, QFSS-078-04.25-L-D-A: $14.80.
+* ERM5-075-02.0-L-DV-TR: $4.70, ERF5-075-05.0-L-DV-TR: $4.91.
+* ERM8-075-02.0-L-DV-TR: $4.70, ERF8-075-05.0-L-DV-TR: $4.91.
+* SEAM8-30-S02.0-S-06-2-K-TR: $14.01, SEAF8-30-05.0-S-06-2-K-TR: $12.96.
+
+# Right-Angle and Edge-Mount
 
 * QTH-RA: QTH-090-01-[F|L]-D-RA-WT-[PGP|K] -- not available? Samtec says "preliminary".
 * QSH-RA: QSH-090-01-[F|L]-D-RA-WT-[GP|K] -- not available? Samtec says "preliminary".
