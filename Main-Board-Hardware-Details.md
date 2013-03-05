@@ -1,3 +1,5 @@
+Hardware details of the Daisho main board design. Definitely a work in progress. Please add questions and ideas as they occur.
+
 # FPGA
 
 Altera EP4C30F29C. 780-pin BGA
