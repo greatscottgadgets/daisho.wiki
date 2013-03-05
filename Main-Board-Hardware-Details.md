@@ -32,7 +32,27 @@ VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in diffe
 
 VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in differential pairs where possible, kept to a bank on the front-end connector.
 
+# Front-End Interface
+
+## Connector
+
+Samtec [QTH](https://www.samtec.com/technical-specifications/default.aspx?SeriesMaster=QTH)/[QSH](https://www.samtec.com/technical-specifications/Default.aspx?SeriesMaster=QSH) in the 90-position, single-ended configuration. This provides 180 signals plus ground plane between the two boards. The QTH/QSH connectors are arranged in banks of 30 positions (60 signals). So the 090 part provides three banks.
+
+### Bank 1
+
+Power and configuration, plus differential pairs for clocks or high-speed serial interfaces.
+
+### Bank 2
+
+Signals from one bank of the FPGA. VCCIO used on this bank is controlled from the front-end. Signals are kept in differential pairs where possible. Applications using single-ended buses will group directional signals on one row of pins or the other, to improve signal integrity a bit.
+
+### Bank 3
+
+Signals from one bank of the FPGA. VCCIO used on this bank is controlled from the front-end. Signals are kept in differential pairs where possible. Applications using single-ended buses will group directional signals on one row of pins or the other, to improve signal integrity a bit.
+
 # Mechanical
+
+Goal is to get the main board design into ~100mm square (or 4", if you're clinging to imperial units).
 
 ## Front-End Stacking
 
