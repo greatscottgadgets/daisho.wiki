@@ -56,7 +56,7 @@ Goal is to get the main board design into ~100mm square (or 4", if you're clingi
 
 ## Front-End Stacking
 
-Front-end boards will be the same dimensions as the main board. Stand-offs will prevent front-end/main board contact, and provide guides for the 
+Front-end boards will be the same dimensions as the main board. Stand-offs will prevent front-end/main board contact, and provide guides for the front-end to minimize damage to the front-end/main board connectors.
 
 It's assumed the stack will be used with the front-end facing up, for easy observation of the target connectors and front-end status indicators.
 
