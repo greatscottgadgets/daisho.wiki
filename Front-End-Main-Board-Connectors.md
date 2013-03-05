@@ -40,7 +40,7 @@ Given the above signal requirements and no signal multiplexing, we need a connec
 
 # Stacking
 
-* QTH-090-01-F-D-A: $8.06, QSH-090-01-F-D-A: $7.90. Available from Digi-Key. Second sourced by TE Connectivity "MICTOR SB".
+* QTH-090-01-F-D-A: $8.06, QSH-090-01-F-D-A: $7.90. Available from Digi-Key. Second sourced by TE Connectivity "MICTOR SB". Samtec offers example single-ended and differential six-layer board layouts that are tested for performance, but only under restrictive (open-source incompatible) license. There are general practices documented in their application notes that appear useful.
 * QTS-075-01-F-D-A: $6.72, QSS-075-01-F-D-A: $6.58.
 * QRM8-078-05.0-L-D-A: $10.41, QRF8-078-05.0-L-D-A: $10.41.
 * QMS-078-05.75-L-D-A: $11.47, QFS-078-04.25-L-D-A: $10.90.
