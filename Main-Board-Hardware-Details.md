@@ -2,7 +2,7 @@ Hardware details of the Daisho main board design. Definitely a work in progress.
 
 # FPGA
 
-Altera EP4C30F29C. 780-pin BGA
+Altera EP4C30F29C in a 780-pin BGA package.
 
 ## Bank Configurations
 
@@ -31,6 +31,10 @@ VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in diffe
 ### Bank 8
 
 VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in differential pairs where possible, kept to a bank on the front-end connector.
+
+## Bitstream Configuration
+
+Bitstreams are loaded through the main board microcontroller, from a micro SD card. FPGA is configured via passive serial (PS) bitstream loading. No other configuration modes are supported, as no effort is being made to wire up signals for other configuration options. JTAG signals are connected to the microcontroller, so JTAG bitstream control is also supported. JTAG does not require modification to the configuration mode signals, so the configuration mode signals are hard-wired.
 
 # Front-End Interface
 
