@@ -32,7 +32,9 @@ VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in diffe
 
 VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in differential pairs where possible, kept to a bank on the front-end connector.
 
-# Front-End Stacking
+# Mechanical
+
+## Front-End Stacking
 
 Front-end boards will be the same dimensions as the main board. Stand-offs will prevent front-end/main board contact, and provide guides for the 
 
