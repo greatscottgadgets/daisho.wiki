@@ -40,6 +40,23 @@ Given the above signal requirements and no signal multiplexing, we need a connec
 
 # Stacking
 
+Benefits with stacking connectors:
+
+* Physically smaller, due to smaller contact pitch.
+* Less signal skew due to smaller physical connector and less routing distance.
+* Higher pin count, due to smaller contact pitch. This makes USB 3.0 and HDMI MITM boards possible in a single connector.
+* Integrated ground blade options for controlled impedance and better high-frequency performance.
+
+Complications with stacking connectors:
+
+* More expensive, on average, than edge-card connectors. This assumes asymmetric connector cost of an edge-card interface, where one half of the mating pair requires only edge contacts, not a manufactured connector.
+* Clearance over main board components. Mated stacking heights of as little as 5mm are possible with the Samtech QTH/QSH. This would likely interfere with the SO-DIMM socket, USB 3.0 connector, power connector, and switching regulator inductor.
+* Heat from the main board and front-end board. Lower stacking heights leave almost no opportunity for convection.
+* Spacers are required to mechanically ensure that the front-end board does not contact components on the main board.
+* I assume they are more fragile than edge-card connectors, due to their more delicate design.
+
+Potential options:
+
 * QTH-090-01-F-D-A: $8.06, QSH-090-01-F-D-A: $7.90. Available from Digi-Key. Second sourced by TE Connectivity "MICTOR SB". Samtec offers example single-ended and differential six-layer board layouts that are tested for performance, but only under restrictive (open-source incompatible) license. There are general practices documented in their application notes that appear useful.
 * QTS-075-01-F-D-A: $6.72, QSS-075-01-F-D-A: $6.58.
 * QRM8-078-05.0-L-D-A: $10.41, QRF8-078-05.0-L-D-A: $10.41.
