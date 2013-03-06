@@ -40,11 +40,15 @@ Bitstreams are loaded through the main board microcontroller, from a micro SD ca
 
 ## Connector
 
-Samtec [QTH](https://www.samtec.com/technical-specifications/default.aspx?SeriesMaster=QTH)/[QSH](https://www.samtec.com/technical-specifications/Default.aspx?SeriesMaster=QSH) in the 90-position, single-ended configuration. This provides 180 signals plus ground plane between the two boards. The QTH/QSH connectors are arranged in banks of 30 positions (60 signals). So the 090 part provides three banks.
+Samtec [QTH](https://www.samtec.com/technical-specifications/default.aspx?SeriesMaster=QTH)/[QSH](https://www.samtec.com/technical-specifications/Default.aspx?SeriesMaster=QSH) in the 90-position, single-ended configuration (QTH-090-01-F-D-A and QSH-090-01-F-D-A). These provide 180 signals plus ground plane between the two boards. The QTH/QSH connectors are arranged in banks of 30 positions (60 signals). So the 090 part provides three banks.
+
+The QTH connector appears to be more mechanically-robust, so it is the connector used on the main board. The QSH connector is used on front-end board, which are assumed to be less valuable than the main board. So it is desirable if a connector wears out, for it to be on the front-end side. But front-ends will see 1/n cycles (assuming "n" front-end boards being used equally), so it may all balance out anyway...
+
+The connectors come in several varieties. The connector footprints are designed to support each of these options.
 
 ### Bank 1
 
-Power and configuration, plus differential pairs for clocks or high-speed serial interfaces.
+Power and configuration, plus differential pairs for clocks or high-speed serial interfaces. These differential pairs match the configuration of the -DP variety of the selected connector.
 
 ### Bank 2
 
