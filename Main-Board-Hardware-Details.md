@@ -22,7 +22,7 @@ Bank 5 will share signals with the onboard USB 3.0 interface, primarily slow sig
 
 ### Bank 6
 
-VCCIO = 1.8V. High-speed (PIPE RX and TX) interfaces to onboard USB 3.0 PHY. Assorted USB 3.0 configuration/status signals.
+VCCIO = 1.8V. High-speed (PIPE RX and TX) interfaces to onboard USB 3.0 PHY. Assorted USB 3.0 configuration/status signals, which should minimize simultaneous switching output (SSO) signal integrity issues (vs. putting ULPI in this bank -- though I suppose ULPI and PIPE will not operate simultaneously?).
 
 ### Bank 7
 
