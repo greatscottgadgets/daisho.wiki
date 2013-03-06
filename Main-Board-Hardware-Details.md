@@ -65,3 +65,7 @@ Front-end boards will be the same dimensions as the main board. Stand-offs will 
 It's assumed the stack will be used with the front-end facing up, for easy observation of the target connectors and front-end status indicators.
 
 Effort will be made to put most or all of the connectors and indicators along one edge of the stack.
+
+# Configuration
+
+Bitstream configuration occurs via an onboard microcontroller with a micro SD card. The microcontroller is from the [http://www.nxp.com/products/microcontrollers/cortex_m0_m0/series/LPC11U00.html](NXP LPC11Uxx series). The microcontroller's USB interface is exposed via a USB micro B connector. SD card interface is via basic SPI, as there is no SDIO peripheral on the chosen microcontroller. The microcontroller implements a FAT filesystem using the [FatFs library](http://elm-chan.org/fsw/ff/00index_e.html). The microcontroller implements some sort of USB interface to command the loading of different bitstreams, so that the SD card does not need to be removed or otherwise manipulted. The microcontroller may implement a USB mass storage device for loading directly over the microcontroller USB interface. A JTAG protocol may also be supported for direct JTAG programming of the FPGA, without involvement of the micro SD card. An ARM-standard, 10-pin 0.050" JTAG/SWD connector is provided for microcontroller software development and debugging.
