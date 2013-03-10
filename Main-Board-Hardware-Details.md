@@ -12,7 +12,7 @@ VCCIO = 3.3V. Configuration and miscellaneous control signals.
 
 ### Bank 2
 
-VCCIO = 1.8V. Configuration signals, mostly to front-end board. In future revisions, transceivers in this bank may deliver differential pairs to the front-end connector.
+VCCIO = 1.8V. Configuration signals, mostly to front-end board. In future revisions, transceivers in this bank may deliver differential pairs to the front-end connector. This bank has its own LDO regulator, set to 1.2V, adjusted upward by a resistor on the front-end board.
 
 ### Banks 3, 4, 5
 
@@ -26,11 +26,11 @@ VCCIO = 1.8V. High-speed (PIPE RX and TX) interfaces to onboard USB 3.0 PHY. Ass
 
 ### Bank 7
 
-VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in differential pairs where possible, kept to a bank on the front-end connector.
+VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in differential pairs where possible, kept to a bank on the front-end connector. This bank has its own LDO regulator, set to 1.2V, adjusted upward by a resistor on the front-end board.
 
 ### Bank 8
 
-VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in differential pairs where possible, kept to a bank on the front-end connector.
+VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in differential pairs where possible, kept to a bank on the front-end connector. This bank has its own LDO regulator, set to 1.2V, adjusted upward by a resistor on the front-end board.
 
 ## Bitstream Configuration
 
