@@ -98,11 +98,11 @@ Using [ATLC](http://atlc.sourceforge.net) to estimate layer characteristics:
 
 ### Microstrip (top and bottom layers)
 
-* 50 Ohms: 0.265 mm trace, 49.8 Ohms, 118 pF/meter, 294 nH/meter, 5.89 ns/meter (5.89 ps/mm, 150 ps/ft).
+* 50 Ohms: 0.265 mm trace, 49.8 Ohms, 118 pF/meter, 294 nH/meter, 5.89 ns/meter (5.89 ps/mm, 150 ps/inch).
 
 ### Stripline (inner layers)
 
-* 50 Ohms: 0.345 mm trace, 50.0 Ohms, 141 pF/meter, 354 nH/meter, 7.08 ns/meter (7.08 ps/mm, 180 ps/ft).
+* 50 Ohms: 0.345 mm trace, 50.0 Ohms, 141 pF/meter, 354 nH/meter, 7.08 ns/meter (7.08 ps/mm, 180 ps/inch).
 
 ## Production
 
