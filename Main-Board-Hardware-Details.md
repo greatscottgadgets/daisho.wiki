@@ -75,3 +75,29 @@ Effort will be made to put most or all of the connectors and indicators along on
 Bitstream configuration occurs via an onboard microcontroller with a micro SD card. The microcontroller is from the (http://www.nxp.com/products/microcontrollers/cortex_m0_m0/series/LPC11U00.html)[NXP LPC11Uxx series]. The microcontroller's USB interface is exposed via a USB micro B connector. SD card interface is via basic SPI, as there is no SDIO peripheral on the chosen microcontroller. The microcontroller implements a FAT filesystem using the [FatFs library](http://elm-chan.org/fsw/ff/00index_e.html). The microcontroller implements some sort of USB interface to command the loading of different bitstreams, so that the SD card does not need to be removed or otherwise manipulted. The microcontroller may implement a USB mass storage device for loading directly over the microcontroller USB interface. A JTAG protocol may also be supported for direct JTAG programming of the FPGA, without involvement of the micro SD card. An ARM-standard, 10-pin 0.050" JTAG/SWD connector is provided for microcontroller software development and debugging.
 
 The microcontroller has an I2C connection to the front-end board, which will typically be connected to an identification EEPROM. The microcontroller reads the front-end identification in order to select a default bitstream to load from the SD card. The SD card socket has an insertion detect feature that restarts the front-end identification and bitstream loading process, which allows the user to conveniently switch bitstreams for a given front-end board, simply by inserting a different SD card.
+
+# PCB Construction
+
+Prototypes use the Sunstone six-layer quickturn process. The [layer stack](http://www.sunstone.com/products-services/quickturn-proto-boards/construction-detail.aspx) is:
+
+* 1.7 mil copper (0.5 oz foil, plated)
+* 6.4 mil Er 4.5 (1 x 2116, 1 x 1080)
+* 1.4 mil copper (1.0 oz)
+* 14.0 mil Er 4.5 (laminate)
+* 1.4 mil copper (1.0 oz)
+* 8.4 mil Er 4.5 (2 x 2116)
+* 1.4 mil copper (1.0 oz)
+* 14.0 mil Er 4.5 (laminate)
+* 1.4 mil copper (1.0 oz)
+* 6.4 mil Er 4.5 (1 x 2116, 1 x 1080)
+* 1.7 mil copper (0.5 oz foil, plated)
+
+Using [ATLC](http://atlc.sourceforge.net) to estimate layer characteristics:
+
+### Microstrip (top and bottom layers)
+
+* 50 Ohms: 0.265 mm trace, 49.8 Ohms, 118 pF/meter, 294 nH/meter, 5.89 ns/meter (5.89 ps/mm, 150 ps/ft).
+
+### Stripline (inner layers)
+
+* ...
