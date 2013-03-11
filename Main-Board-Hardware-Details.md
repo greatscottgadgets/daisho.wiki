@@ -100,4 +100,4 @@ Using [ATLC](http://atlc.sourceforge.net) to estimate layer characteristics:
 
 ### Stripline (inner layers)
 
-* ...
+* 50 Ohms: 0.345 mm trace, 50.0 Ohms, 141 pF/meter, 354 nH/meter, 7.08 ns/meter (7.08 ps/mm, 180 ps/ft).
