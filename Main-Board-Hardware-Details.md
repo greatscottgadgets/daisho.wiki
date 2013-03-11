@@ -78,6 +78,8 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 
 # PCB Construction
 
+## Prototypes
+
 Prototypes use the Sunstone six-layer quickturn process. The [layer stack](http://www.sunstone.com/products-services/quickturn-proto-boards/construction-detail.aspx) is:
 
 * 1.7 mil copper (0.5 oz foil, plated)
@@ -101,3 +103,7 @@ Using [ATLC](http://atlc.sourceforge.net) to estimate layer characteristics:
 ### Stripline (inner layers)
 
 * 50 Ohms: 0.345 mm trace, 50.0 Ohms, 141 pF/meter, 354 nH/meter, 7.08 ns/meter (7.08 ps/mm, 180 ps/ft).
+
+## Production
+
+To be determined... But likely to include a 4.4 mil spacing between top/bottom and ground/power planes. With no edge-card connector requirement now, a 32 mil PCB may also be possible, which would provide thinner controlled impedance traces.
