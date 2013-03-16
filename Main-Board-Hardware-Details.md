@@ -82,27 +82,28 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 
 Prototypes use the Sunstone six-layer quickturn process. The [layer stack](http://www.sunstone.com/products-services/quickturn-proto-boards/construction-detail.aspx) is:
 
-* 1.7 mil copper (0.5 oz foil, plated)
+* Layer 1: 1.7 mil copper (0.5 oz foil, plated)
 * 6.4 mil Er 4.5 (1 x 2116, 1 x 1080)
-* 1.4 mil copper (1.0 oz)
+* Layer 2: 1.4 mil copper (1.0 oz)
 * 14.0 mil Er 4.5 (laminate)
-* 1.4 mil copper (1.0 oz)
+* Layer 3: 1.4 mil copper (1.0 oz)
 * 8.4 mil Er 4.5 (2 x 2116)
-* 1.4 mil copper (1.0 oz)
+* Layer 4: 1.4 mil copper (1.0 oz)
 * 14.0 mil Er 4.5 (laminate)
-* 1.4 mil copper (1.0 oz)
+* Layer 5: 1.4 mil copper (1.0 oz)
 * 6.4 mil Er 4.5 (1 x 2116, 1 x 1080)
-* 1.7 mil copper (0.5 oz foil, plated)
+* Layer 6: 1.7 mil copper (0.5 oz foil, plated)
+
+### Ground and Power Planes
+
+Layer 2 is Ground. Layer 5 is power. The distance between planes is 39.2 mils (1mm). Capacitance between power and ground planes is estimated at 25.8pF per square inch, or 4pF per square centimeter.
+
+### Controlled Impedance
 
 Using [ATLC](http://atlc.sourceforge.net) to estimate layer characteristics:
 
-### Microstrip (top and bottom layers)
-
-* 50 Ohms: 0.265 mm trace, 49.8 Ohms, 118 pF/meter, 294 nH/meter, 5.89 ns/meter (5.89 ps/mm, 150 ps/inch).
-
-### Stripline (inner layers)
-
-* 50 Ohms: 0.345 mm trace, 50.0 Ohms, 141 pF/meter, 354 nH/meter, 7.08 ns/meter (7.08 ps/mm, 180 ps/inch).
+* Microstrip (top and bottom layers) of 50 Ohms: 0.265 mm trace, 49.8 Ohms, 118 pF/meter, 294 nH/meter, 5.89 ns/meter (5.89 ps/mm, 150 ps/inch).
+* Stripline (inner layers) of 50 Ohms: 0.345 mm trace, 50.0 Ohms, 141 pF/meter, 354 nH/meter, 7.08 ns/meter (7.08 ps/mm, 180 ps/inch).
 
 ## Production
 
