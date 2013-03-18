@@ -36,6 +36,16 @@ VCCIO = 1.8V default, or front-end controlled. High-speed signals, kept in diffe
 
 Bitstreams are loaded through the main board microcontroller, from a micro SD card. FPGA is configured via passive serial (PS) bitstream loading. No other configuration modes are supported, as no effort is being made to wire up signals for other configuration options. JTAG signals are connected to the microcontroller, so JTAG bitstream control is also supported. JTAG does not require modification to the configuration mode signals, so the configuration mode signals are hard-wired.
 
+# USB 3.0
+
+The main board has one USB 3.0 "SuperSpeed" interface, implemented by a TI TUSB1310A, connected to the FPGA. Both the ULPI (USB 2.0 LS/FS/HS) and PIPE (USB 3.0 SS) interfaces are supported.
+
+### Reference Clock
+
+The TUSB1310A receives its reference clock via a crystal, but may be optionally configured to run from an Si5351 clock output or an oscillator. An oscillator is assumed impractical because of the jitter requirements and expense and power requirements of a low-jitter oscillator.
+
+The TUSB1310A errata recommends using a 40MHz reference clock if the spread-spectrum clocking feature is used. A higher clock speed is also preferred to lower jitter due to noise induced into the clock signal. Since the FPGA will ultimately synchronize with the PLL output from the TUSB1310A, there's little point in trying to 
+
 # Front-End Interface
 
 ## Connector
