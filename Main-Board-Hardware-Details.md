@@ -44,7 +44,7 @@ The main board has one USB 3.0 "SuperSpeed" interface, implemented by a TI TUSB1
 
 The TUSB1310A receives its reference clock via a crystal, but may be optionally configured to run from an Si5351 clock output or an oscillator. An oscillator is assumed impractical because of the jitter requirements and expense and power requirements of a low-jitter oscillator.
 
-The TUSB1310A errata recommends using a 40MHz reference clock if the spread-spectrum clocking feature is used. A higher clock speed is also preferred to lower jitter due to noise induced into the clock signal. Since the FPGA will ultimately synchronize with the PLL output from the TUSB1310A, there's little point in trying to 
+The TUSB1310A errata recommends using a 40MHz reference clock if the spread-spectrum clocking feature is used. A higher clock speed is also preferred to lower jitter due to noise induced into the clock signal. Since the FPGA will ultimately synchronize with the PLL output from the TUSB1310A (which will be at unknown phase relative to the reference clock), there's little point in trying to source the USB 3.0 reference clock off of some common FPGA/clock generator source. The indeterminate USB 3.0 interface clocks will require unique clock domains inside the FPGA, which should not be a significant challenge.
 
 # Front-End Interface
 
