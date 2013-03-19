@@ -97,7 +97,7 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 * 2V5: VCCA
 * 3V3: Bank 1 (configuration, requires 3V3, 3V0, or 2V5)
 
-VCCIOs for banks connected to the front end are controlled by the front end. If no front end board is attached, the VCCIOs must be at a valid voltage. (Cyclone IV datasheet, table 1-3: "VCCIO for all I/O banks must be powered up during device operation.") So, use a diode from 1V2 supply, with < 0.1V drop at 10mA (assuming no activity on bank) to meet bank VCCIO requirements. Because of the voltage drop as current increases, front-end boards should not rely on this mechanism to supply 1V2 VCCIO, and should take responsibility for powering VCCIO at 1V2.
+VCCIOs for banks connected to the front end are controlled by the front end. If no front end board is attached, the VCCIOs must be at a valid voltage. (Cyclone IV datasheet, table 1-3: "VCCIO for all I/O banks must be powered up during device operation.") So, use a diode from 1V2 supply, with < 0.05V drop at 10mA (assuming no activity on bank) to meet bank VCCIO requirements. Because of the voltage drop as current increases, front-end boards should not rely on this mechanism to supply 1V2 VCCIO, and should take responsibility for powering VCCIO at 1V2.
 
 ### USB
 
