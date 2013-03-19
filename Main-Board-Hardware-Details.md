@@ -92,34 +92,34 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 
 ### FPGA
 
-1V2: VCCINT, VCCD_PLL
-1V8: Bank 3/4 (DDR2), Bank 5 (DDR2/USB3), Bank 6 (USB3)
-2V5: VCCA
-3V3: Bank 1 (configuration, requires 3V3, 3V0, or 2V5)
+* 1V2: VCCINT, VCCD_PLL
+* 1V8: Bank 3/4 (DDR2), Bank 5 (DDR2/USB3), Bank 6 (USB3)
+* 2V5: VCCA
+* 3V3: Bank 1 (configuration, requires 3V3, 3V0, or 2V5)
 
-VCCIOs for banks connected to the front end are controlled by the front end. If no front end board is attached, the VCCIOs must be at a valid voltage. (Cyclone IV datasheet, table 1-3: "VCCIO for all I/O banks must be powered up during device operation.")
+VCCIOs for banks connected to the front end are controlled by the front end. If no front end board is attached, the VCCIOs must be at a valid voltage. (Cyclone IV datasheet, table 1-3: "VCCIO for all I/O banks must be powered up during device operation.") So, use a diode from 1V2 supply, with < 0.1V drop at 10mA (assuming no activity on bank) to meet bank VCCIO requirements. Because of the voltage drop as current increases, front-end boards should not rely on this mechanism to supply 1V2 VCCIO, and should take responsibility for powering VCCIO at 1V2.
 
 ### USB
 
-1V1: VDD1P1, VDDA1P1 (216mW typical)
-1V8: VDD1P8, VDDA1P8 (205mW typical)
-3V3: VDDA3P3 (13mW typical)
+* 1V1: VDD1P1, VDDA1P1 (216mW typical)
+* 1V8: VDD1P8, VDDA1P8 (205mW typical)
+* 3V3: VDDA3P3 (13mW typical)
 
 ### DDR2 SO-DIMM
 
-1V8: VDD, VDDQ
-0V9: VREF (reference voltage, very low loading, may be voltage divider?)
-1V8 - 3V3: VDDSPD. Optional temperature sensor support may be dependent on certain VDDSPD voltage sub-range, which appears to be 3V0 - 3V6. So prefer 3V3? Also makes hooking up to microcontroller SPI easier...
+* 1V8: VDD, VDDQ
+* 0V9: VREF (reference voltage, very low loading, may be voltage divider?)
+* 1V8 - 3V3: VDDSPD. Optional temperature sensor support may be dependent on certain VDDSPD voltage sub-range, which appears to be 3V0 - 3V6. So prefer 3V3? Also makes hooking up to microcontroller SPI easier...
 
 ### Clock Generator
 
-2V5 or 3V3: Core
-1V8, 2V5, or 3V3: Output drivers
+* 2V5 or 3V3: Core
+* 1V8, 2V5, or 3V3: Output drivers (under control of front-end board?)
 
 ### Microcontroller, SD Card
 
-1V8 - 3V6: LPC11U14
-2V7 - 3V6: SD card
+* 3V3: LPC11U14 (requires 1V8 - 3V6)
+* 3V3: SD card (requires 2V7 - 3V6)
 
 ### Front End
 
