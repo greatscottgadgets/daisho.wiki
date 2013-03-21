@@ -90,18 +90,25 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 
 ## Topology
 
-* V_USB or V_FE or V_MB (3V6 or more)
-  * FET to front end, microcontroller-activated
-  * Switcher down to 3V3
+There are three power sources on the main board: USB voltage (VUSB), a power connector on the main board (VMB), or power from the front end board (VFE). The voltage from any of these sources is required to be 3.6 V or higher (TODO: Exact number depends on switcher selection and power-OR'ing scheme losses).
+
+From the unregulated power source, power is regulated and distributed thusly:
+
+* FET to front end, microcontroller-activated
+* Switcher down to 3.3 V
     * FET to front end, microcontroller-activated
     * Microcontroller
     * SD Card
     * FPGA VCCIO1 (config)
     * DDR2 VDDSPD
     * USB VDDA3P3 (13mW)
-    * LDO to 2V5
-      * FPGA VCCA
-  * Switcher down to 1V8
+    * Clock Generator VDD
+    * Clock Generator VDDI2C
+    * Clock Generator VDDOA
+    * Clock Generator VDDOB
+    * LDO to 2.5 V
+        * FPGA VCCA
+* Switcher down to 1.8 V
     * FET to front end, microcontroller-activated
     * FPGA VCCIO3 (DDR2)
     * FPGA VCCIO4 (DDR2)
@@ -111,15 +118,17 @@ The microcontroller has an I2C connection to the front-end board, which will typ
     * DDR2 VDDQ
     * USB VDD1P8
     * USB VDDA1P8
-    * LDO to 1V2
-      * FPGA VCCINT
-      * FPGA VCCD_PLL
-      * FPGA VCCIO2 (if FE not present)
-      * FPGA VCCIO7 (if FE not present)
-      * FPGA VCCIO8 (if FE not present)
-    * LDO to 1V1
-      * USB VDD1P1
-      * USB VDDA1P1
+    * LDO to 1.2 V
+        * FPGA VCCINT
+        * FPGA VCCD_PLL
+        * FPGA VCCIO2 (if front end not powered, microcontroller-activated)
+        * FPGA VCCIO7 (if front end not powered, microcontroller-activated)
+        * FPGA VCCIO8 (if front end not powered, microcontroller-activated)
+    * LDO to 1.1 V
+        * USB VDD1P1
+        * USB VDDA1P1
+
+TODO: Clock generator VDDOC and VDDOD are under control of the front end?
 
 ## Requirements
 
