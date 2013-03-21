@@ -88,6 +88,39 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 
 # Power Distribution
 
+## Topology
+
+* V_USB or V_FE or V_MB (3V6 or more)
+  * FET to front end, microcontroller-activated
+  * Switcher down to 3V3
+    * FET to front end, microcontroller-activated
+    * Microcontroller
+    * SD Card
+    * FPGA VCCIO1 (config)
+    * DDR2 VDDSPD
+    * USB VDDA3P3 (13mW)
+    * LDO to 2V5
+      * FPGA VCCA
+  * Switcher down to 1V8
+    * FET to front end, microcontroller-activated
+    * FPGA VCCIO3 (DDR2)
+    * FPGA VCCIO4 (DDR2)
+    * FPGA VCCIO5 (DDR2, USB)
+    * FPGA VCCIO6 (USB)
+    * DDR2 VDD
+    * DDR2 VDDQ
+    * USB VDD1P8
+    * USB VDDA1P8
+    * LDO to 1V2
+      * FPGA VCCINT
+      * FPGA VCCD_PLL
+      * FPGA VCCIO2 (if FE not present)
+      * FPGA VCCIO7 (if FE not present)
+      * FPGA VCCIO8 (if FE not present)
+    * LDO to 1V1
+      * USB VDD1P1
+      * USB VDDA1P1
+
 ## Requirements
 
 ### FPGA
@@ -97,7 +130,9 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 * 2V5: VCCA
 * 3V3: Bank 1 (configuration, requires 3V3, 3V0, or 2V5)
 
-VCCIOs for banks connected to the front end are controlled by the front end. If no front end board is attached, the VCCIOs must be at a valid voltage. (Cyclone IV datasheet, table 1-3: "VCCIO for all I/O banks must be powered up during device operation.") So, use a diode from 1V2 supply, with < 0.05V drop at 10mA (assuming no activity on bank) to meet bank VCCIO requirements. Because of the voltage drop as current increases, front-end boards should not rely on this mechanism to supply 1V2 VCCIO, and should take responsibility for powering VCCIO at 1V2.
+VCCIOs for banks connected to the front end are controlled by the front end. If no front end board is attached, the VCCIOs must be at a valid voltage. (Cyclone IV datasheet, table 1-3: "VCCIO for all I/O banks must be powered up during device operation.") So, use a diode from 1V2 supply, with < 0.05V drop at 10mA (assuming no activity on bank) to meet bank VCCIO requirements. Because of the voltage drop as current increases, front-end boards should not rely on this mechanism to supply 1V2 VCCIO, and should take responsibility for powering VCCIO at 1V2. However, there is also an [Altera knowledge base article](http://www.altera.com/support/kdb/solutions/rd05022012_430.html) that suggests only configuration banks need VCCIO in the recommended range, as it's required to leave power-on reset. There is a foreboding comment about Altera not characterizing devices in the VCCIO=0 state, however.
+
+It might be easier just to gate all supplies to the front-end and have a pseudo hot-plug arrangement. Supplies are gated by FETs controlled by the microcontroller. Front-end sources VCCIOs that it sends back through the connector. FETs also gate the default 1V2 supply onto the front-end VCCIOs, but are activated exclusively to the front-end power supply.
 
 ### USB
 
