@@ -90,17 +90,21 @@ The microcontroller has an I2C connection to the front-end board, which will typ
 
 ## Topology
 
-There are three power sources on the main board: USB voltage (VUSB), a power connector on the main board (VMB), or power from the front end board (VFE). The voltage from any of these sources is required to be 3.6 V or higher (TODO: Exact number depends on switcher selection and power-OR'ing scheme losses).
+There are three power sources on the main board: USB voltage (VUSB), a power connector on the main board (VMB), or power from the front end board (VFE). The voltage from any of these sources is required to be 4.4 V or higher.
 
-From the unregulated power source, power is regulated and distributed thusly:
+The unregulated sources are selected using Schottky diodes to OR the sources together. Assume 0.5V loss maximum across the diode in the path of the active source.
+
+From the unregulated power source (3.9V to 4.7V, 900mA maximum), power is regulated and distributed thusly:
+
+TODO: Consider swapping TPS624xx channels, or upgrade switcher to support 2.0A on 1.8V channel?
 
 * FET to front end, microcontroller-activated
-* Switcher down to 3.3 V
+* Switcher down to 3.3 V (90% efficient: 3.16W/0.95A max, TPS62420: 1.0A limit)
     * FET to front end, microcontroller-activated
     * Microcontroller
     * SD Card
     * FPGA VCCIO1 (config)
-    * DDR2 VDDSPD
+    * DDR2 VDDSPD (3mA max)
     * USB VDDA3P3 (13mW)
     * Clock Generator VDD
     * Clock Generator VDDI2C
@@ -108,25 +112,25 @@ From the unregulated power source, power is regulated and distributed thusly:
     * Clock Generator VDDOB
     * LDO to 2.5 V
         * FPGA VCCA
-* Switcher down to 1.8 V
+* Switcher down to 1.8 V (90% efficient: 3.16W/1.75A max, TPS62420: 0.6A limit)
     * FET to front end, microcontroller-activated
     * FPGA VCCIO3 (DDR2)
     * FPGA VCCIO4 (DDR2)
     * FPGA VCCIO5 (DDR2, USB)
     * FPGA VCCIO6 (USB)
-    * DDR2 VDD
+    * DDR2 VDD (200mA max during self-refresh)
     * DDR2 VDDQ
-    * USB VDD1P8
-    * USB VDDA1P8
-    * LDO to 1.2 V
+    * USB VDD1P8 (128mW/71mA typical)
+    * USB VDDA1P8 (77mW/43mA typical)
+    * LDO to 1.2 V (??? typical, 0.6V drop = ??? loss)
         * FPGA VCCINT
         * FPGA VCCD_PLL
         * FPGA VCCIO2 (if front end not powered, microcontroller-activated)
         * FPGA VCCIO7 (if front end not powered, microcontroller-activated)
         * FPGA VCCIO8 (if front end not powered, microcontroller-activated)
-    * LDO to 1.1 V
-        * USB VDD1P1
-        * USB VDDA1P1
+    * LDO to 1.1 V (220mW/200mA typical, 0.7V drop = 140mW loss)
+        * USB VDD1P1 (98mW/89mA typical)
+        * USB VDDA1P1 (118mW/107mA typical)
 
 TODO: Clock generator VDDOC and VDDOD are under control of the front end?
 
