@@ -118,7 +118,7 @@ TODO: Consider swapping TPS624xx channels, or upgrade switcher to support 2.0A o
     * FPGA VCCIO4 (DDR2)
     * FPGA VCCIO5 (DDR2, USB)
     * FPGA VCCIO6 (USB)
-    * DDR2 VDD (200mA max during self-refresh)
+    * DDR2 VDD (700mA typical @ 133MHz, extrapolated from 2GByte Micron SODIMM across 1GHz/800MHz/667MHz specs. 200mA max during self-refresh -- not clock dependent.)
     * DDR2 VDDQ
     * USB VDD1P8 (128mW/71mA typical)
     * USB VDDA1P8 (77mW/43mA typical)
