@@ -4,6 +4,10 @@ Hardware details of the Daisho main board design. Definitely a work in progress.
 
 Altera EP4C30F29C in a 780-pin BGA package.
 
+## PLL assignments
+
+Front end boards with two interfaces will often provide two clocks (one for each interface) running either at different clock speeds, or from the same clock reference but with different phases. This requires two of the FPGA PLLs. And each PLL is directly accessible from only one side of the FPGA. So the front end connector must provide PLL clock inputs from two sides of the FPGA to minimize jitter induced by FPGA routing.
+
 ## Bank Configurations
 
 ### Bank 1
