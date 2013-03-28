@@ -44,6 +44,10 @@ Bitstreams are loaded through the main board microcontroller, from a micro SD ca
 
 The main board has one USB 3.0 "SuperSpeed" interface, implemented by a TI TUSB1310A, connected to the FPGA. Both the ULPI (USB 2.0 LS/FS/HS) and PIPE (USB 3.0 SS) interfaces are supported.
 
+Support for OTG and Host mode is desired on the main board USB interface. The type A connector was entertained, but would prevent USB LS/FS/HS support and sourcing power from a host using an A-A cable. (A-A cables do not connect VBUS or D+/D-.)
+
+A micro-AB connector was found that supports through-hole mechanical support.
+
 ### Reference Clock
 
 The TUSB1310A receives its reference clock via a crystal, but may be optionally configured to run from an Si5351 clock output or an oscillator. An oscillator is assumed impractical because of the jitter requirements and expense and power requirements of a low-jitter oscillator.
