@@ -11,3 +11,5 @@
 * Improve connector for FPGA JTAG?
 * Use 2.1mm ID DC jack, since 2.5mm seems more uncommon, and not necessarily correlated to higher-current DC adapters?
 * Expose TUSB1310A JTAG pins as test points, at least?
+* Fiducials for major components, for mass assembly, if necessary?
+* Silkscreen reference designators, just to be helpful? 
