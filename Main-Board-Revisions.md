@@ -10,3 +10,4 @@
 * Open up the V1P8 switcher component placement a bit for easier hand-soldering?
 * Improve connector for FPGA JTAG?
 * Use 2.1mm ID DC jack, since 2.5mm seems more uncommon, and not necessarily correlated to higher-current DC adapters?
+* Expose TUSB1310A JTAG pins as test points, at least?
