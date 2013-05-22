@@ -1,0 +1,11 @@
+# Main Board Revisions, Notes
+
+## 20130507
+
+### Known Issues
+
+* Fix footprint alignment problem (or check part number) for DDR2 socket.
+* Microcontroller SWD connector is mirrored. Do not follow Sullins' pin numbering scheme!
+* Look at using a boost/buck switcher to replace VRAW with +5V regulated. Would provide better VUSB regulation to hosted USB devices, allow a wider range of DC adapter voltages to be used. Might enable use with a lithium or other ~3.5V batteries.
+* Open up the V1P8 switcher component placement a bit for easier hand-soldering?
+* Improve connector for FPGA JTAG?
