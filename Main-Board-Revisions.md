@@ -12,4 +12,5 @@
 * Use 2.1mm ID DC jack, since 2.5mm seems more uncommon, and not necessarily correlated to higher-current DC adapters?
 * Expose TUSB1310A JTAG pins as test points, at least?
 * Fiducials for major components, for mass assembly, if necessary?
-* Silkscreen reference designators, just to be helpful? 
+* Silkscreen reference designators, just to be helpful?
+* Check out silkscreen outlines on *some* resistors on the back side, which seem to be missing.
