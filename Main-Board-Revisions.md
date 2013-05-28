@@ -14,3 +14,5 @@
 * Fiducials for major components, for mass assembly, if necessary?
 * Silkscreen reference designators, just to be helpful?
 * Check out silkscreen outlines on *some* resistors on the back side, which seem to be missing.
+* Figure out why MIC5207 ADJ caps seem to cause low-level (~100mV, ~22kHz) oscillations on the regulated output.
+* Add LEDs to FPGA outputs! Entertain using LED-oriented transistor packages like those used on the BeagleBone Black (DMC56404) to get around voltage/drive complications.
