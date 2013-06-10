@@ -17,3 +17,4 @@
 * Figure out why MIC5207 ADJ caps seem to cause low-level (~100mV, ~22kHz) oscillations on the regulated output.
 * Add LEDs to FPGA outputs! Entertain using LED-oriented transistor packages like those used on the BeagleBone Black (DMC56404) to get around voltage/drive complications.
 * Renumber clock/input-only pins on front end banks to not be a generic number on the schematic.
+* Find room for a 2x5 0.1" USB Blaster JTAG connector. See [USB-Blaster Download Cable User Guide](http://www.altera.com/literature/ug/ug_usb_blstr.pdf) for more details.
