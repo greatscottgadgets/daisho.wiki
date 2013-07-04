@@ -18,3 +18,4 @@
 * Add LEDs to FPGA outputs! Entertain using LED-oriented transistor packages like those used on the BeagleBone Black (DMC56404) to get around voltage/drive complications.
 * Renumber clock/input-only pins on front end banks to not be a generic number on the schematic.
 * Find room for a 2x5 0.1" USB Blaster JTAG connector. See [USB-Blaster Download Cable User Guide](http://www.altera.com/literature/ug/ug_usb_blstr.pdf) for more details.
+* Swap RX and TX pairs on the USB 3.0 SS connector. Pay heed to USB 3.0 ECN 17, and do not trust table 5-6, or the USB3120 datasheet, which apparently copied the erroneous table 5-6 from the USB spec.
