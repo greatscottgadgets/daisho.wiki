@@ -9,7 +9,7 @@
 * Look at using a boost/buck switcher to replace VRAW with +5V regulated. Would provide better VUSB regulation to hosted USB devices, allow a wider range of DC adapter voltages to be used. Might enable use with a lithium or other ~3.5V batteries.
 * Open up the V1P8 switcher component placement a bit for easier hand-soldering?
 * Improve connector for FPGA JTAG?
-* Use 2.1mm ID DC jack, since 2.5mm seems more uncommon, and not necessarily correlated to higher-current DC adapters?
+* Use 2.1mm ID DC jack, since 2.5mm seems more uncommon, and not necessarily correlated to higher-current DC adapters? Marshallh recommends: http://www.digikey.com/product-detail/en/PJ-051AH/CP-051AH-ND/1644587
 * Expose TUSB1310A JTAG pins as test points, at least?
 * Fiducials for major components, for mass assembly, if necessary?
 * Silkscreen reference designators, just to be helpful?
