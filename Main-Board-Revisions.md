@@ -4,6 +4,7 @@
 
 ### Known Issues
 
+* I2C pinning on FPGA complains about an output too close to a VREF pin. Move the I2C pins elsewhere?
 * Fix footprint alignment problem for DDR2 socket. Pay attention to "D3" and "D4" measurements on datasheet, which establish a stagger between the rows of pins on each side of the connector.
 * ~~Microcontroller SWD connector numbering is mirrored. Do not follow Sullins' pin numbering scheme!~~
 * ~~FPGA JTAG connector numbering is mirrored. Do not follow Sullins' pin numbering scheme!~~
