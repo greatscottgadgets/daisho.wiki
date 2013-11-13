@@ -4,6 +4,7 @@
 
 ### Known Issues and Concerns
 
+* Protection on DC jack input for overvoltage or reverse polarity?
 * I2C pinning on FPGA complains about an output too close to a VREF pin. Move the I2C pins elsewhere?
 * ~~DDR2 interface is untested.~~
 * ~~Fix footprint alignment problem for DDR2 socket. Pay attention to "D3" and "D4" measurements on datasheet, which establish a stagger between the rows of pins on each side of the connector.~~
